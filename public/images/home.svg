@@ -1,0 +1,195 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" width="800" height="600" fill="none">
+  <defs>
+    
+    <filter id="cardShadow" x="-15%" y="-15%" width="130%" height="140%">
+      <feDropShadow dx="0" dy="14" stdDeviation="16" flood-color="#0F172A" flood-opacity="0.16" />
+    </filter>
+    <filter id="softShadow" x="-15%" y="-15%" width="130%" height="140%">
+      <feDropShadow dx="0" dy="8" stdDeviation="10" flood-color="#0F172A" flood-opacity="0.12" />
+    </filter>
+
+    
+    <linearGradient id="phoneScreen" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#1E3A8A" />
+      <stop offset="100%" stop-color="#172554" />
+    </linearGradient>
+    <linearGradient id="shieldGrad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#10B981" />
+      <stop offset="100%" stop-color="#0D9488" />
+    </linearGradient>
+    <linearGradient id="binaryBg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0B253A" />
+      <stop offset="100%" stop-color="#071929" />
+    </linearGradient>
+
+    
+    <clipPath id="binaryClip">
+      <circle cx="505" cy="275" r="152" />
+    </clipPath>
+
+    
+    <pattern id="stripes" width="12" height="12" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
+      <line x1="0" y1="0" x2="0" y2="12" stroke="#38BDF8" stroke-width="4" stroke-opacity="0.35" />
+    </pattern>
+  </defs>
+
+  
+  <g id="background-accents">
+    
+    <circle cx="155" cy="140" r="58" fill="#38BDF8" fill-opacity="0.18" />
+    <circle cx="620" cy="365" r="78" fill="#2DD4BF" fill-opacity="0.16" />
+    <circle cx="140" cy="430" r="62" fill="url(#stripes)" />
+
+    
+    <g fill="#60A5FA" fill-opacity="0.45">
+      <circle cx="85" cy="195" r="3" /><circle cx="101" cy="195" r="3" /><circle cx="117" cy="195" r="3" />
+      <circle cx="85" cy="211" r="3" /><circle cx="101" cy="211" r="3" /><circle cx="117" cy="211" r="3" />
+      <circle cx="85" cy="227" r="3" /><circle cx="101" cy="227" r="3" /><circle cx="117" cy="227" r="3" />
+    </g>
+
+    
+    <circle cx="385" cy="88" r="7" stroke="#0EA5E9" stroke-width="3" />
+    <circle cx="680" cy="135" r="10" fill="#2DD4BF" fill-opacity="0.7" />
+    <circle cx="710" cy="310" r="7" stroke="#3B82F6" stroke-width="3" />
+    <circle cx="95" cy="340" r="6" fill="#10B981" fill-opacity="0.7" />
+    <polygon points="435,72 450,82 438,94" stroke="#14B8A6" stroke-width="2.5" fill="none" />
+    <polygon points="695,435 712,442 701,458" fill="#38BDF8" fill-opacity="0.65" />
+    <polygon points="98,495 112,502 100,514" stroke="#2563EB" stroke-width="2.5" fill="none" />
+    <line x1="655" y1="95" x2="688" y2="68" stroke="#38BDF8" stroke-width="3.5" stroke-linecap="round" />
+    <line x1="680" y1="365" x2="715" y2="335" stroke="#2DD4BF" stroke-width="3.5" stroke-linecap="round" />
+  </g>
+
+  
+  <g id="binary-sphere">
+    <circle cx="505" cy="275" r="154" fill="url(#binaryBg)" stroke="#14B8A6" stroke-width="3" stroke-opacity="0.65" />
+    <g clip-path="url(#binaryClip)" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="16" font-weight="600" fill="#10B981" fill-opacity="0.38" letter-spacing="3">
+      <text x="360" y="150">010100101101001010101</text>
+      <text x="350" y="176">110010100010110100110</text>
+      <text x="345" y="202">001011010010101100101</text>
+      <text x="345" y="228">101001011001010010110</text>
+      <text x="345" y="254">011010100101101001010</text>
+      <text x="345" y="280">100101011010010110010</text>
+      <text x="345" y="306">010110010101001011010</text>
+      <text x="345" y="332">110010110010101100101</text>
+      <text x="350" y="358">001010010110100101011</text>
+      <text x="360" y="384">101101001010011010100</text>
+      <text x="375" y="410">0100110101011001010</text>
+    </g>
+  </g>
+
+  
+  <g id="smartphone" filter="url(#cardShadow)">
+    
+    <rect x="138" y="96" width="224" height="422" rx="34" fill="#0F2544" />
+    
+    <rect x="148" y="92" width="224" height="422" rx="34" fill="#1E3A5F" />
+    
+    <rect x="158" y="102" width="204" height="402" rx="26" fill="#FFFFFF" />
+    
+    <rect x="167" y="114" width="186" height="378" rx="18" fill="url(#phoneScreen)" />
+
+    
+    <path d="M222 114 H298 C298 124 291 130 282 130 H238 C229 130 222 124 222 114 Z" fill="#FFFFFF" />
+    <rect x="245" y="118" width="30" height="4" rx="2" fill="#CBD5E1" />
+
+    
+    <rect x="135" y="165" width="4" height="32" rx="2" fill="#1E3A5F" />
+    <rect x="135" y="210" width="4" height="48" rx="2" fill="#1E3A5F" />
+
+    
+    <g id="whatsapp-icon" transform="translate(220, 292) scale(0.74)">
+      
+      <circle cx="0" cy="0" r="46" fill="#FFFFFF" />
+      
+      <path d="M0 -38 C21 -38 38 -21 38 0 C38 21 21 38 0 38 C-6.8 38 -13.2 36.2 -18.7 33 L-36 38 L-30.8 21.3 C-35.3 15.3 -38 8 -38 0 C-38 -21 -21 -38 0 -38 Z" fill="#25D366" />
+      
+      <path d="M-13 -15 C-11.5 -16.5 -9.5 -16.5 -8 -14.5 L-4.5 -9.5 C-3.5 -8 -3.8 -6.2 -5 -5 L-7.2 -3 C-5.5 0.8 -1.5 4.8 2.5 6.8 L4.8 4.5 C6 3.3 7.8 3 9.3 4 L14.3 7.5 C16.3 9 16.3 11 14.8 12.5 L12.5 14.8 C9.5 17.8 3.5 17.2 -2.5 13.2 C-8.5 9.2 -14.5 3.2 -17.5 -3.5 C-19.8 -8.8 -18.2 -12.8 -15 -15.5 Z" fill="#FFFFFF" />
+    </g>
+
+    
+    <g id="telegram-icon" transform="translate(300, 292)">
+      
+      <circle cx="0" cy="0" r="34" fill="#FFFFFF" />
+      
+      <circle cx="0" cy="0" r="29" fill="#26A5E4" />
+      
+      <path d="M-14 -1.2 L11.5 -11 C12.7 -11.4 13.7 -10.7 13.3 -9.1 L9 11.2 C8.7 12.6 7.8 12.9 6.6 12.3 L-0.2 7.3 L-3.5 10.5 C-3.9 10.9 -4.2 11.2 -5 11.2 L-4.5 4.2 L8.1 -7.2 C8.6 -7.7 8 -8 7.2 -7.5 L-8.3 2.3 L-15.1 0.2 C-16.5 -0.2 -16.5 -1.2 -14 -1.2 Z" fill="#FFFFFF" />
+    </g>
+
+    
+    <g id="chat-bubbles">
+      <rect x="188" y="368" width="128" height="36" rx="10" fill="#22C55E" />
+      <rect x="200" y="380" width="82" height="5" rx="2.5" fill="#FFFFFF" fill-opacity="0.9" />
+      <rect x="200" y="390" width="52" height="5" rx="2.5" fill="#FFFFFF" fill-opacity="0.6" />
+
+      <rect x="214" y="416" width="122" height="36" rx="10" fill="#38BDF8" />
+      <rect x="226" y="428" width="76" height="5" rx="2.5" fill="#FFFFFF" fill-opacity="0.9" />
+      <rect x="226" y="438" width="48" height="5" rx="2.5" fill="#FFFFFF" fill-opacity="0.6" />
+    </g>
+  </g>
+
+  
+  <g id="otp-modal" filter="url(#cardShadow)">
+    
+    <rect x="305" y="142" width="280" height="222" rx="16" fill="#FFFFFF" />
+    
+    <path d="M305 158 C305 149.2 312.2 142 321 142 H569 C577.8 142 585 149.2 585 158 V172 H305 V158 Z" fill="#2563EB" />
+    
+    <circle cx="325" cy="157" r="4.5" fill="#F87171" />
+    <circle cx="340" cy="157" r="4.5" fill="#FBBF24" />
+    <circle cx="355" cy="157" r="4.5" fill="#34D399" />
+
+    
+    <g id="security-shield" transform="translate(445, 212)">
+      <path d="M0 -24 L21 -15 V-1 C21 12.5 12 22.5 0 27 C-12 22.5 -21 12.5 -21 -1 V-15 Z" fill="url(#shieldGrad)" />
+      <path d="M-8 1 L-2 7 L9 -6" stroke="#FFFFFF" stroke-width="3.8" stroke-linecap="round" stroke-linejoin="round" />
+    </g>
+
+    
+    <g id="otp-boxes" font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="26" font-weight="700" text-anchor="middle">
+      
+      <rect x="339" y="256" width="46" height="52" rx="10" fill="#F1F5F9" stroke="#CBD5E1" stroke-width="1.5" />
+      <text x="362" y="291" fill="#0F172A">4</text>
+      <line x1="348" y1="300" x2="376" y2="300" stroke="#10B981" stroke-width="2.5" stroke-linecap="round" />
+
+      
+      <rect x="395" y="256" width="46" height="52" rx="10" fill="#F1F5F9" stroke="#CBD5E1" stroke-width="1.5" />
+      <text x="418" y="291" fill="#0F172A">7</text>
+      <line x1="404" y1="300" x2="432" y2="300" stroke="#10B981" stroke-width="2.5" stroke-linecap="round" />
+
+      
+      <rect x="451" y="256" width="46" height="52" rx="10" fill="#EFF6FF" stroke="#2563EB" stroke-width="2" />
+      <line x1="460" y1="300" x2="488" y2="300" stroke="#2563EB" stroke-width="2.5" stroke-linecap="round" />
+
+      
+      <rect x="507" y="256" width="46" height="52" rx="10" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1.5" />
+      <line x1="516" y1="300" x2="544" y2="300" stroke="#94A3B8" stroke-width="2.5" stroke-linecap="round" />
+    </g>
+
+    
+    <g transform="translate(445, 336)">
+      <circle cx="-44" cy="-3" r="6" stroke="#CBD5E1" stroke-width="2.5" />
+      <path d="M-44 -9 A6 6 0 0 1 -38 -3" stroke="#2563EB" stroke-width="2.5" stroke-linecap="round" />
+      <text x="8" y="1" font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="13" font-weight="600" fill="#475569" text-anchor="middle">Verifying OTP...</text>
+    </g>
+  </g>
+
+  
+  
+  <g id="lock-badge" filter="url(#softShadow)" transform="translate(652, 224)">
+    <circle cx="0" cy="0" r="30" fill="#FFFFFF" />
+    <circle cx="0" cy="0" r="24" fill="#EFF6FF" />
+    <path d="M-7 -3 V-8 C-7 -11.9 -3.9 -15 0 -15 C3.9 -15 7 -11.9 7 -8 V-3" stroke="#2563EB" stroke-width="3" stroke-linecap="round" />
+    <rect x="-11" y="-3" width="22" height="17" rx="4" fill="#2563EB" />
+    <circle cx="0" cy="5.5" r="2.2" fill="#FFFFFF" />
+  </g>
+
+  
+  <g id="verified-pill" filter="url(#softShadow)" transform="translate(465, 412)">
+    <rect x="0" y="0" width="206" height="64" rx="14" fill="#FFFFFF" />
+    <circle cx="32" cy="32" r="16" fill="#DCFCE7" />
+    <path d="M25 32 L30 37 L39 27" stroke="#16A34A" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" />
+    <text x="60" y="29" font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="14" font-weight="700" fill="#0F172A">Instant Delivery</text>
+    <text x="60" y="46" font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="12" font-weight="500" fill="#64748B">OTP Verified</text>
+  </g>
+</svg>

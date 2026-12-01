@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 310 96" width="310" height="96" fill="none">
+  <defs>
+    <linearGradient id="shieldRed" x1="10" y1="10" x2="82" y2="87" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#E10619" />
+      <stop offset="100%" stop-color="#B80010" />
+    </linearGradient>
+    <linearGradient id="otpBlue" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0095DA" />
+      <stop offset="100%" stop-color="#0077B6" />
+    </linearGradient>
+  </defs>
+
+  
+  <g id="logo-icon">
+    
+    <path d="M46 10 L76 20 C79.5 21.2 82 24.5 82 28.2 V48 C82 67.5 66.5 80.5 46 87 C25.5 80.5 10 67.5 10 48 V28.2 C10 24.5 12.5 21.2 16 20 L46 10 Z" fill="url(#shieldRed)" />
+
+    
+    <path d="M46 27 C58.2 27 68 35.5 68 46 C68 56.5 58.2 65 46 65 C42.4 65 39 64.2 36 62.9 L26 66 L29.2 57.2 C25.9 54 24 50.2 24 46 C24 35.5 33.8 27 46 27 Z" fill="#FFFFFF" />
+
+    
+    <path d="M36.5 46.5 L43 53 L56.5 39.5" fill="none" stroke="#008CD2" stroke-width="5.2" stroke-linecap="round" stroke-linejoin="round" />
+  </g>
+
+  
+  <g id="logo-text" font-family="system-ui, -apple-system, &#39;Segoe UI&#39;, Roboto, Inter, sans-serif">
+    
+    <text x="102" y="61" font-size="44" font-weight="800" letter-spacing="-1.5" fill="#D90416">WP</text>
+
+    
+    <rect x="184" y="23" width="112" height="50" rx="12" fill="url(#otpBlue)" />
+    <text x="240" y="59" font-size="34" font-weight="800" letter-spacing="2.5" fill="#FFFFFF" text-anchor="middle">OTP</text>
+  </g>
+</svg>

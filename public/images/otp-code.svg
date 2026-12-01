@@ -1,0 +1,146 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 540" width="800" height="540" fill="none">
+  <defs>
+    
+    <filter id="cardShadow" x="-15%" y="-15%" width="130%" height="140%">
+      <feDropShadow dx="0" dy="12" stdDeviation="14" flood-color="#0F172A" flood-opacity="0.14" />
+    </filter>
+    <filter id="softShadow" x="-15%" y="-15%" width="130%" height="140%">
+      <feDropShadow dx="0" dy="6" stdDeviation="8" flood-color="#0F172A" flood-opacity="0.10" />
+    </filter>
+
+    
+    <radialGradient id="glowBlue" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#0095DA" stop-opacity="0.18" />
+      <stop offset="100%" stop-color="#0095DA" stop-opacity="0" />
+    </radialGradient>
+    <radialGradient id="glowGreen" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#22C55E" stop-opacity="0.18" />
+      <stop offset="100%" stop-color="#22C55E" stop-opacity="0" />
+    </radialGradient>
+
+    
+    <linearGradient id="otpBlue" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0095DA" />
+      <stop offset="100%" stop-color="#0077B6" />
+    </linearGradient>
+    <linearGradient id="greenGrad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#22C55E" />
+      <stop offset="100%" stop-color="#16A34A" />
+    </linearGradient>
+
+    
+    <g id="wm-whatsapp">
+      <circle cx="0" cy="0" r="32" fill="#22C55E" />
+      <path d="M-10 -12 C-9 -13 -7.5 -13 -6.3 -11.5 L-3.5 -7.5 C-2.8 -6.3 -3 -4.9 -4 -4 L-5.7 -2.4 C-4.3 0.6 -1.2 3.8 2 5.4 L3.8 3.6 C4.8 2.6 6.2 2.4 7.4 3.1 L11.4 5.9 C13 7.1 13 8.8 11.9 10 L10 11.9 C7.6 14.2 2.8 13.7 -2 10.5 C-6.8 7.3 -11.6 2.6 -14 -2.8 C-15.8 -7 -14.5 -10.2 -12 -12.4 Z" fill="#FFFFFF" />
+    </g>
+  </defs>
+
+  
+  <g id="background-design">
+    
+    <circle cx="590" cy="260" r="210" fill="url(#glowBlue)" />
+    <circle cx="230" cy="280" r="200" fill="url(#glowGreen)" />
+
+    
+    <path d="M442 222 C462 222 462 222 486 222" fill="none" stroke="#0095DA" stroke-width="2.5" stroke-dasharray="6 6" stroke-opacity="0.45" />
+
+    
+    <use href="#wm-whatsapp" transform="translate(730, 86) scale(1.05) rotate(14)" opacity="0.11" />
+    <use href="#wm-whatsapp" transform="translate(442, 92) scale(0.9) rotate(-14)" opacity="0.11" />
+    <use href="#wm-whatsapp" transform="translate(744, 445) scale(1.1) rotate(-10)" opacity="0.11" />
+    <use href="#wm-whatsapp" transform="translate(78, 480) scale(0.85) rotate(-12)" opacity="0.11" />
+
+    
+    <g fill="#64748B" fill-opacity="0.22">
+      <circle cx="715" cy="215" r="2.5" /><circle cx="731" cy="215" r="2.5" /><circle cx="747" cy="215" r="2.5" />
+      <circle cx="715" cy="231" r="2.5" /><circle cx="731" cy="231" r="2.5" /><circle cx="747" cy="231" r="2.5" />
+      <circle cx="715" cy="247" r="2.5" /><circle cx="731" cy="247" r="2.5" /><circle cx="747" cy="247" r="2.5" />
+    </g>
+
+    
+    <circle cx="92" cy="76" r="8" fill="none" stroke="#0095DA" stroke-opacity="0.28" stroke-width="2.5" />
+    <circle cx="452" cy="465" r="10" fill="none" stroke="#22C55E" stroke-opacity="0.28" stroke-width="2.5" />
+  </g>
+
+  
+  <g id="otp-message-card" filter="url(#cardShadow)">
+    <rect x="52" y="124" width="388" height="196" rx="22" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1.5" />
+
+    
+    <rect x="76" y="146" width="176" height="28" rx="14" fill="#DCFCE7" />
+    <circle cx="92" cy="160" r="5" fill="#16A34A" />
+    <text x="104" y="165" font-family="system-ui, -apple-system, &#39;Segoe UI&#39;, Roboto, sans-serif" font-size="12" font-weight="700" fill="#15803D">INSTANT DELIVERY</text>
+
+    
+    <text x="76" y="212" font-family="system-ui, -apple-system, &#39;Segoe UI&#39;, Roboto, sans-serif" font-size="24" font-weight="800" fill="#0F172A">Verification Code: <tspan fill="#0077B6">842915</tspan></text>
+    <text x="76" y="248" font-family="system-ui, -apple-system, &#39;Segoe UI&#39;, Roboto, sans-serif" font-size="18" font-weight="500" fill="#475569">Valid for 5 minutes. Keep it private</text>
+    <text x="76" y="274" font-family="system-ui, -apple-system, &#39;Segoe UI&#39;, Roboto, sans-serif" font-size="18" font-weight="500" fill="#475569">for your account security.</text>
+  </g>
+
+  
+  <g id="channel-bar" filter="url(#softShadow)">
+    <rect x="52" y="348" width="388" height="76" rx="18" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1.5" />
+
+    
+    <g transform="translate(96, 386) scale(0.66)">
+      <path d="M0 -33 C18.2 -33 33 -18.2 33 0 C33 18.2 18.2 33 0 33 C-5.9 33 -11.5 31.4 -16.2 28.6 L-31 33 L-26.7 18.5 C-30.6 13.3 -33 6.9 -33 0 C-33 -18.2 -18.2 -33 0 -33 Z" fill="#25D366" />
+      <path d="M-11 -13 C-9.8 -14.2 -8.1 -14.2 -6.8 -12.5 L-3.8 -8.2 C-3 -6.9 -3.2 -5.3 -4.3 -4.3 L-6.2 -2.6 C-4.7 0.7 -1.3 4.1 2.2 5.9 L4.1 3.9 C5.2 2.8 6.7 2.6 8 3.4 L12.3 6.4 C14 7.7 14 9.5 12.8 10.8 L10.8 12.8 C8.2 15.3 3 14.8 -2.2 11.4 C-7.3 7.9 -12.5 2.8 -15.1 -3 C-17.1 -7.6 -15.7 -11 -13 -13.4 Z" fill="#FFFFFF" />
+    </g>
+
+    
+    <text x="138" y="382" font-family="system-ui, -apple-system, &#39;Segoe UI&#39;, Roboto, sans-serif" font-size="16" font-weight="800" fill="#0F172A">WhatsApp OTP</text>
+    <text x="138" y="403" font-family="system-ui, -apple-system, &#39;Segoe UI&#39;, Roboto, sans-serif" font-size="13" font-weight="500" fill="#64748B">Fast &amp; secure OTP verification</text>
+  </g>
+
+  
+  <g id="smartphone" filter="url(#cardShadow)">
+    
+    <rect x="492" y="68" width="236" height="412" rx="34" fill="#0F172A" />
+    
+    <rect x="503" y="79" width="214" height="390" rx="25" fill="#F8FAFC" />
+    
+    <rect x="582" y="90" width="56" height="6" rx="3" fill="#CBD5E1" />
+
+    
+    <g transform="translate(610, 152)">
+      <circle cx="0" cy="0" r="32" fill="#EFF6FF" />
+      <path d="M0 -20 L18 -12 V-1 C18 10.5 10.5 19 0 23 C-10.5 19 -18 10.5 -18 -1 V-12 Z" fill="url(#otpBlue)" />
+      <path d="M-7 1 L-2 6 L8 -5" fill="none" stroke="#FFFFFF" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round" />
+    </g>
+
+    
+    <text x="610" y="214" font-family="system-ui, -apple-system, &#39;Segoe UI&#39;, Roboto, sans-serif" font-size="19" font-weight="800" fill="#0F172A" text-anchor="middle">Enter OTP Code</text>
+    <text x="610" y="234" font-family="system-ui, -apple-system, &#39;Segoe UI&#39;, Roboto, sans-serif" font-size="12" font-weight="500" fill="#64748B" text-anchor="middle">Sent to your WhatsApp</text>
+
+    
+    <g font-family="system-ui, -apple-system, &#39;Segoe UI&#39;, Roboto, sans-serif" font-size="18" font-weight="800" text-anchor="middle">
+      <rect x="518" y="256" width="26" height="36" rx="6" fill="#FFFFFF" stroke="#0095DA" stroke-width="1.8" />
+      <text x="531" y="280" fill="#0F172A">8</text>
+
+      <rect x="550" y="256" width="26" height="36" rx="6" fill="#FFFFFF" stroke="#0095DA" stroke-width="1.8" />
+      <text x="563" y="280" fill="#0F172A">4</text>
+
+      <rect x="582" y="256" width="26" height="36" rx="6" fill="#FFFFFF" stroke="#0095DA" stroke-width="1.8" />
+      <text x="595" y="280" fill="#0F172A">2</text>
+
+      <rect x="614" y="256" width="26" height="36" rx="6" fill="#FFFFFF" stroke="#0095DA" stroke-width="1.8" />
+      <text x="627" y="280" fill="#0F172A">9</text>
+
+      <rect x="646" y="256" width="26" height="36" rx="6" fill="#FFFFFF" stroke="#0095DA" stroke-width="1.8" />
+      <text x="659" y="280" fill="#0F172A">1</text>
+
+      <rect x="678" y="256" width="26" height="36" rx="6" fill="#FFFFFF" stroke="#0095DA" stroke-width="1.8" />
+      <text x="691" y="280" fill="#0F172A">5</text>
+    </g>
+
+    
+    <rect x="526" y="318" width="168" height="42" rx="10" fill="url(#greenGrad)" />
+    <text x="610" y="344" font-family="system-ui, -apple-system, &#39;Segoe UI&#39;, Roboto, sans-serif" font-size="15" font-weight="700" fill="#FFFFFF" text-anchor="middle">Verified Successfully</text>
+
+    
+    <g transform="translate(610, 412)">
+      <rect x="-56" y="-16" width="112" height="28" rx="14" fill="#E2E8F0" />
+      <text x="0" y="2" font-family="system-ui, -apple-system, &#39;Segoe UI&#39;, Roboto, sans-serif" font-size="11" font-weight="700" fill="#475569" text-anchor="middle">256-Bit Encrypted</text>
+    </g>
+  </g>
+</svg>
