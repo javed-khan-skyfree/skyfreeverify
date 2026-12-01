@@ -893,5 +893,17 @@ div.nsl-container-grid[data-align="space-between"] .nsl-container-buttons {
   background-color: #F6F7FB !important;
 }
 
+.elementor-233 .elementor-element.elementor-element-23e6e6f5>.elementor-widget-container,
+.elementor-233 .elementor-element.elementor-element-5f009b49>.elementor-element-populated {
+  padding: 0 !important;
+}
+
+.elementor-233 .elementor-widget-image img[src$=".svg"] {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+
+
 
 
